@@ -1,10 +1,10 @@
 library language.test.tokenizer.tab_tokenizer_test;
 
 import 'package:language/src/tokenizer.dart';
-import 'package:unittest/unittest.dart';
+import 'package:test/test.dart';
 
 void main() {
-  TabTokenizer tokenizer = new TabTokenizer();
+  TabTokenizer tokenizer = TabTokenizer();
   test('test TabTokenizer', () {
 
     expect(tokenizer.tokenize('Elizabeth\tis hungry'),

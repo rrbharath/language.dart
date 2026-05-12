@@ -1,10 +1,10 @@
 library language.test.tokenizer.space_tokenizer_test;
 
 import 'package:language/src/tokenizer.dart';
-import 'package:unittest/unittest.dart';
+import 'package:test/test.dart';
 
 void main() {
-  SpaceTokenizer tokenizer = new SpaceTokenizer();
+  SpaceTokenizer tokenizer = SpaceTokenizer();
   test('test SpaceTokenizer', () {
 
     expect(tokenizer.tokenize('Elizabeth is hungry'),
